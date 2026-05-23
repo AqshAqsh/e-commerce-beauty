@@ -1,0 +1,11 @@
+<?php
+session_start();
+
+// session destroy
+session_unset();
+session_destroy();
+
+// redirect to login page
+header("Location: admin_login.php");
+exit();
+?>
